@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b4af802feea0f5b40bb6210663ffd94a
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 285234
+  packageName: Scene Fusion 2 Indie - Real-time Collaboration
+  packageVersion: 2.0.5
+  assetPath: Assets/com.kinematicsoup.scenefusion2indie/Shaders/BrushPreview.shader
+  uploadId: 967282

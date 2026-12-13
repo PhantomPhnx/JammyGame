@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7430040606740524947
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6343629234811254896}
+  - component: {fileID: 6222853563143535287}
+  m_Layer: 0
+  m_Name: spawnManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6343629234811254896
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7430040606740524947}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6222853563143535287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7430040606740524947}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2660b0f82f83774f8bf4ead35415573, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  remainingEnemyAmmount: 0
+  fodder:
+  - {fileID: 6352762275087938334, guid: 0601b9f7e6ec5fb41aff771ed336abc4, type: 3}
+  - {fileID: 6352762275087938334, guid: c8a877a5608e2914d8e71e37890229ea, type: 3}
+  elites:
+  - {fileID: 2710871321935620589, guid: 7da49c8068eb6da4ab1914334566c1aa, type: 3}
+  - {fileID: 2710871321935620589, guid: 9e19dec25eeba164db11be283eceef5b, type: 3}
+  bosses:
+  - {fileID: 7002898009539785012, guid: 6e0f034908b622541ba713ee499c8ebc, type: 3}
+  - {fileID: 7002898009539785012, guid: 4f5af48772734a847b7ec32fc0d695cc, type: 3}
+  wave: 0
+  round: 0
+  spawnRadius: 15
+  world:
+    serializedVersion: 2
+    m_Bits: 1
+  bounds:
+    serializedVersion: 2
+    m_Bits: 4096
+  enemySpawnPos: []

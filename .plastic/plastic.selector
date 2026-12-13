@@ -1,0 +1,3 @@
+rep "JammyGame/JammyGame@20066582305260@cloud"
+  path "/"
+    smartbranch "/main"

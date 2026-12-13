@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2368436262176857157
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2639692106863451301}
+  - component: {fileID: 1942162055106757558}
+  - component: {fileID: 7708003567350052649}
+  m_Layer: 0
+  m_Name: ItemManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2639692106863451301
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2368436262176857157}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1942162055106757558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2368436262176857157}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 804a38f30d84ce34599dc9c263c5d877, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GamblingLogic
+--- !u!114 &7708003567350052649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2368436262176857157}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d713c485476c9b947b05dd39629a6153, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemManager
+  GamblingLogic: {fileID: 1942162055106757558}
+  CommonItems:
+  - {fileID: 8497376752261129432, guid: 7303884ea1f24c34ba3281f53ad0a0a1, type: 3}
+  - {fileID: 8497376752261129432, guid: cb50939e733d0784fa45db3349aaea37, type: 3}
+  - {fileID: 7806453461860559637, guid: ce6ec4fec9f794c428d3050c30d6b300, type: 3}
+  - {fileID: 7806453461860559637, guid: 56b14d01b5b65fa40a9a88ec46ccf1df, type: 3}
+  RareItems:
+  - {fileID: 7806453461860559637, guid: bf8893243d4684a4c9603a3cb8983ba1, type: 3}
+  - {fileID: 8497376752261129432, guid: 788a375fcf7eb46468568bebe42ed4d6, type: 3}
+  - {fileID: 8497376752261129432, guid: 35f5345c15af4564994d866ce1eb2983, type: 3}
+  - {fileID: 8497376752261129432, guid: 33af43129b9d1a2419c622affad74fb1, type: 3}
+  - {fileID: 7806453461860559637, guid: b585e86d02091a948a29cea7cb790568, type: 3}
+  UltraRareItems:
+  - {fileID: 8497376752261129432, guid: 3c8ac827a606e6041b9bb9d0b2c901fb, type: 3}
+  - {fileID: 8497376752261129432, guid: dfed31dd4f1f7044e9564d724c16cf61, type: 3}
+  - {fileID: 7806453461860559637, guid: 507b37287ac361c40ac8e929adde23ed, type: 3}
+  LegendaryItems:
+  - {fileID: 7806453461860559637, guid: 745ea5c60a5b4a54a81468a8afcfa5ac, type: 3}
+  - {fileID: 7806453461860559637, guid: af2abc239ad09c14faaa1c04c94564e4, type: 3}
+  - {fileID: 7806453461860559637, guid: f4352a0c777a7fc4394405929c3b0ec2, type: 3}
+  MythicItems:
+  - {fileID: 8497376752261129432, guid: 73b6f4b99406dab4dbcbbb29092e193e, type: 3}
+  - {fileID: 8497376752261129432, guid: 5aeac842885f1a541846a84ce1eb08a7, type: 3}
+  - {fileID: 7806453461860559637, guid: 2d28f63a213eda645b5be940069c03b3, type: 3}
+  CelestialItems:
+  - {fileID: 7806453461860559637, guid: 124ab47a5e3a7d84782e3bf669671f55, type: 3}
+  - {fileID: 8497376752261129432, guid: d504c2d018072834fa15b35377c62e67, type: 3}
+  - {fileID: 8497376752261129432, guid: fa2265fbf9541ad4f8fafc12b6121337, type: 3}
+  - {fileID: 7806453461860559637, guid: e8ef640a3fc73554b9374d57f0046c2b, type: 3}
+  SpecialItems:
+  - {fileID: 7806453461860559637, guid: 52ab89ba673d05641bcf7489a4d42daa, type: 3}
+  - {fileID: 7806453461860559637, guid: 0aaac78386cbc3041888a06ebe2230be, type: 3}
+  - {fileID: 7806453461860559637, guid: 06bc6d8714a5b494893199b46f00264d, type: 3}
+  Eggs:
+  - {fileID: 6996781241006440403, guid: 999327fc535480145890bab17dcb2022, type: 3}
+  - {fileID: 4657705682687679663, guid: fa570b4fb941e9f41a9a0421f50e81c2, type: 3}
+  - {fileID: 3722497451741080702, guid: 62f58bad5e113504b85df42a177f81b9, type: 3}
+  - {fileID: 4681795494619325583, guid: 83ae6e19c8be9e8429367a5f09ed7460, type: 3}
+  - {fileID: 3195533998843829224, guid: ddb96a6fd5fc5214aba6e34d22ca55dc, type: 3}
+  - {fileID: 7776239885408502642, guid: f9597980ddec0d8408dc1abfd34c92da, type: 3}
+  world:
+    serializedVersion: 2
+    m_Bits: 1
+  commonLength: 0
+  rareLength: 0
+  ultraRareLength: 0
+  legendaryLength: 0
+  mythicLength: 0
+  celestialLength: 0
+  specialLength: 0
+  eggDiameter: 0.4

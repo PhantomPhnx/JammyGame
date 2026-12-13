@@ -1,0 +1,9 @@
+{
+	"projectId": 1,
+	"projectName": "JammyGame",
+	"scene": "SampleScene",
+	"creator": "PhantomPhnx",
+	"version": "2.0.5",
+	"port": 8000,
+	"application": "Unity 6000.5.6f1"
+}

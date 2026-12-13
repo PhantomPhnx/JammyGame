@@ -1,0 +1,18 @@
+﻿<Solution>
+  <Project Path="AllIn1SharedExtensionsAssembly.Editor.csproj" />
+  <Project Path="KinematicSoup.SceneFusion.Editor.csproj" />
+  <Project Path="AllIn1SharedAssembly.Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="AllIn1VfxToolkitAssembly.Editor.csproj" />
+  <Project Path="Febucci.TextAnimatorForUnity.Runtime.csproj" />
+  <Project Path="AllIn1SharedExtensionsAssembly.csproj" />
+  <Project Path="AllIn1VfxToolkitAssembly.csproj" />
+  <Project Path="AllIn1VfxDemoScriptAssemblies.csproj" />
+  <Project Path="AllIn1SharedAssembly.csproj" />
+  <Project Path="Febucci.TextAnimatorForUnity.UITk.Runtime.csproj" />
+  <Project Path="AllIn1VfxTexDemoAssembly.csproj" />
+  <Project Path="Febucci.TextAnimatorForUnity.TMP.Runtime.csproj" />
+  <Project Path="Febucci.TextAnimatorForUnity.Input.Runtime.csproj" />
+  <Project Path="Febucci.Attributes.Runtime.csproj" />
+  <Project Path="KinematicSoup.SceneFusion.csproj" />
+</Solution>

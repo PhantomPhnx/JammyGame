@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d6e6dd5910787a74c9a60c1f60e21b0e
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 285234
+  packageName: Scene Fusion 2 Indie - Real-time Collaboration
+  packageVersion: 2.0.5
+  assetPath: Assets/com.kinematicsoup.scenefusion2indie/CHANGELOG.md
+  uploadId: 967282
